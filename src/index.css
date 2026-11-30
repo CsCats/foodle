@@ -195,9 +195,37 @@ button {
   }
 }
 
+.mode {
+  position: relative;
+  z-index: 1;
+  transition: color 280ms ease;
+}
+
 .mode:disabled {
   cursor: default;
   opacity: 1;
+}
+
+.mode-thumb {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  left: 2px;
+  width: calc(50% - 2px);
+  border-radius: 999px;
+  background: var(--color-ink);
+  transition: transform 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mode-thumb[data-side='solve'] {
+  transform: translateX(100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mode,
+  .mode-thumb {
+    transition: none;
+  }
 }
 
 .key {
