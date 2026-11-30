@@ -1,0 +1,287 @@
+{
+  "letter": "b",
+  "words": [
+    {
+      "id": "bacon",
+      "answer": "bacon",
+      "category": "meat",
+      "description": "Crispy breakfast strips."
+    },
+    {
+      "id": "bacon-and-eggs",
+      "answer": "bacon and eggs",
+      "category": "breakfast",
+      "description": "Crispy pork beside an egg."
+    },
+    {
+      "id": "bagel",
+      "answer": "bagel",
+      "category": "breakfast",
+      "description": "Chewy ring with a schmear."
+    },
+    {
+      "id": "baguette",
+      "answer": "baguette",
+      "category": "bread",
+      "description": "Long crackly loaf."
+    },
+    {
+      "id": "baked-beans",
+      "answer": "baked beans",
+      "category": "side",
+      "description": "Sweet tangy legumes from a can."
+    },
+    {
+      "id": "baked-potato",
+      "answer": "baked potato",
+      "category": "side",
+      "description": "Split open and loaded."
+    },
+    {
+      "id": "baked-ziti",
+      "answer": "baked ziti",
+      "category": "dish",
+      "description": "Tube pasta in the oven, red sauce."
+    },
+    {
+      "id": "baking-soda",
+      "answer": "baking soda",
+      "category": "pantry",
+      "description": "White powder for batter."
+    },
+    {
+      "id": "banana",
+      "answer": "banana",
+      "category": "fruit",
+      "description": "Curved yellow fruit you peel."
+    },
+    {
+      "id": "banana-bread",
+      "answer": "banana bread",
+      "category": "dessert",
+      "description": "Sweet loaf from the overripe ones."
+    },
+    {
+      "id": "banana-split",
+      "answer": "banana split",
+      "category": "dessert",
+      "description": "Scoops, sauce, and a cherry."
+    },
+    {
+      "id": "barbecue-sauce",
+      "answer": "barbecue sauce",
+      "category": "condiment",
+      "description": "Sweet smoky glaze."
+    },
+    {
+      "id": "basil",
+      "answer": "basil",
+      "category": "herb",
+      "description": "Sweet green leaves for pasta."
+    },
+    {
+      "id": "bean-sprouts",
+      "answer": "bean sprouts",
+      "category": "vegetable",
+      "description": "Crunchy pale shoots."
+    },
+    {
+      "id": "beef",
+      "answer": "beef",
+      "category": "meat",
+      "description": "Steaks, roasts, or ground."
+    },
+    {
+      "id": "beef-jerky",
+      "answer": "beef jerky",
+      "category": "snack",
+      "description": "Dried seasoned strips."
+    },
+    {
+      "id": "beef-stew",
+      "answer": "beef stew",
+      "category": "soup",
+      "description": "Meat and vegetables in gravy."
+    },
+    {
+      "id": "beer",
+      "answer": "beer",
+      "category": "drink",
+      "description": "From a pint or a bottle."
+    },
+    {
+      "id": "beet",
+      "answer": "beet",
+      "category": "vegetable",
+      "description": "Deep red root that stains."
+    },
+    {
+      "id": "bell-pepper",
+      "answer": "bell pepper",
+      "category": "vegetable",
+      "description": "Crunchy. Green, red, or yellow."
+    },
+    {
+      "id": "biscuit",
+      "answer": "biscuit",
+      "category": "bread",
+      "description": "Fluffy, split and buttered."
+    },
+    {
+      "id": "biscuits-and-gravy",
+      "answer": "biscuits and gravy",
+      "category": "breakfast",
+      "description": "Flaky rounds under sausage sauce."
+    },
+    {
+      "id": "black-pepper",
+      "answer": "black pepper",
+      "category": "pantry",
+      "description": "The grind at the table."
+    },
+    {
+      "id": "blackberry",
+      "answer": "blackberry",
+      "category": "fruit",
+      "description": "Dark and seedy."
+    },
+    {
+      "id": "blt",
+      "answer": "blt",
+      "category": "sandwich",
+      "description": "Ordered by three initials."
+    },
+    {
+      "id": "blue-cheese",
+      "answer": "blue cheese",
+      "category": "dairy",
+      "description": "Crumbly, with veins."
+    },
+    {
+      "id": "blueberry",
+      "answer": "blueberry",
+      "category": "fruit",
+      "description": "Small and dusty blue."
+    },
+    {
+      "id": "blueberry-pie",
+      "answer": "blueberry pie",
+      "category": "dessert",
+      "description": "Baked crust of those small blue ones."
+    },
+    {
+      "id": "bok-choy",
+      "answer": "bok choy",
+      "category": "vegetable",
+      "description": "Thick white stems, mild leaves."
+    },
+    {
+      "id": "bologna",
+      "answer": "bologna",
+      "category": "meat",
+      "description": "Soft mild deli slices."
+    },
+    {
+      "id": "bread",
+      "answer": "bread",
+      "category": "bread",
+      "description": "A loaf or a roll."
+    },
+    {
+      "id": "bread-pudding",
+      "answer": "bread pudding",
+      "category": "dessert",
+      "description": "Stale cubes baked in custard."
+    },
+    {
+      "id": "breadsticks",
+      "answer": "breadsticks",
+      "category": "side",
+      "description": "Skinny, salted, served warm."
+    },
+    {
+      "id": "breakfast-burrito",
+      "answer": "breakfast burrito",
+      "category": "breakfast",
+      "description": "Eggs rolled in a warm tortilla."
+    },
+    {
+      "id": "brie",
+      "answer": "brie",
+      "category": "dairy",
+      "description": "Soft, with a white rind."
+    },
+    {
+      "id": "brisket",
+      "answer": "brisket",
+      "category": "meat",
+      "description": "Smoked low and slow."
+    },
+    {
+      "id": "broccoli",
+      "answer": "broccoli",
+      "category": "vegetable",
+      "description": "Green and tree shaped."
+    },
+    {
+      "id": "brown-sugar",
+      "answer": "brown sugar",
+      "category": "pantry",
+      "description": "Moist, a little molasses."
+    },
+    {
+      "id": "brownie",
+      "answer": "brownie",
+      "category": "dessert",
+      "description": "Dense fudgy square."
+    },
+    {
+      "id": "brussels-sprouts",
+      "answer": "brussels sprouts",
+      "category": "vegetable",
+      "description": "Tiny cabbage buds."
+    },
+    {
+      "id": "bubble-tea",
+      "answer": "bubble tea",
+      "category": "drink",
+      "description": "Cold and milky, with chewy pearls."
+    },
+    {
+      "id": "buffalo-wings",
+      "answer": "buffalo wings",
+      "category": "dish",
+      "description": "Fried, in a tangy pepper coating."
+    },
+    {
+      "id": "burrito",
+      "answer": "burrito",
+      "category": "dish",
+      "description": "A big tortilla around rice and beans."
+    },
+    {
+      "id": "butter",
+      "answer": "butter",
+      "category": "dairy",
+      "description": "Yellow, on toast."
+    },
+    {
+      "id": "butter-chicken",
+      "answer": "butter chicken",
+      "category": "dish",
+      "description": "Mild creamy tomato curry."
+    },
+    {
+      "id": "buttermilk",
+      "answer": "buttermilk",
+      "category": "dairy",
+      "description": "Tangy, for biscuits and pancakes."
+    },
+    {
+      "id": "butternut-squash",
+      "answer": "butternut squash",
+      "category": "vegetable",
+      "description": "Tan outside, sweet orange inside."
+    }
+  ]
+}

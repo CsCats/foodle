@@ -1,0 +1,29 @@
+{
+  "letter": "v",
+  "words": [
+    {
+      "id": "vanilla",
+      "answer": "vanilla",
+      "category": "pantry",
+      "description": "The extract."
+    },
+    {
+      "id": "vegetable-oil",
+      "answer": "vegetable oil",
+      "category": "pantry",
+      "description": "Neutral, for frying."
+    },
+    {
+      "id": "veggie-burger",
+      "answer": "veggie burger",
+      "category": "dish",
+      "description": "A meatless patty on a bun."
+    },
+    {
+      "id": "vinegar",
+      "answer": "vinegar",
+      "category": "pantry",
+      "description": "Sour, for dressing."
+    }
+  ]
+}

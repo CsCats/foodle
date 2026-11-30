@@ -1,0 +1,71 @@
+{
+  "letter": "e",
+  "words": [
+    {
+      "id": "eclair",
+      "answer": "eclair",
+      "category": "dessert",
+      "description": "Oblong, filled, and iced."
+    },
+    {
+      "id": "edamame",
+      "answer": "edamame",
+      "category": "appetizer",
+      "description": "Salted pods."
+    },
+    {
+      "id": "egg-roll",
+      "answer": "egg roll",
+      "category": "appetizer",
+      "description": "Thick fried wrapper."
+    },
+    {
+      "id": "eggplant",
+      "answer": "eggplant",
+      "category": "vegetable",
+      "description": "Glossy purple."
+    },
+    {
+      "id": "eggplant-parmesan",
+      "answer": "eggplant parmesan",
+      "category": "dish",
+      "description": "Breaded slices, sauce, and cheese."
+    },
+    {
+      "id": "eggs",
+      "answer": "eggs",
+      "category": "pantry",
+      "description": "Boiled, fried, or scrambled."
+    },
+    {
+      "id": "eggs-benedict",
+      "answer": "eggs benedict",
+      "category": "breakfast",
+      "description": "Muffin, ham, poached, hollandaise."
+    },
+    {
+      "id": "enchilada",
+      "answer": "enchilada",
+      "category": "dish",
+      "description": "Rolled tortilla under red sauce."
+    },
+    {
+      "id": "energy-drink",
+      "answer": "energy drink",
+      "category": "drink",
+      "description": "Sweet can, meant to wake you up."
+    },
+    {
+      "id": "english-muffin",
+      "answer": "english muffin",
+      "category": "breakfast",
+      "description": "Round, split, and toasted."
+    },
+    {
+      "id": "espresso",
+      "answer": "espresso",
+      "category": "drink",
+      "description": "A small strong shot."
+    }
+  ]
+}

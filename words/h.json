@@ -1,0 +1,59 @@
+{
+  "letter": "h",
+  "words": [
+    {
+      "id": "ham",
+      "answer": "ham",
+      "category": "meat",
+      "description": "Cured pork, sliced."
+    },
+    {
+      "id": "hamburger",
+      "answer": "hamburger",
+      "category": "dish",
+      "description": "Patty on a bun."
+    },
+    {
+      "id": "hash-browns",
+      "answer": "hash browns",
+      "category": "breakfast",
+      "description": "Shredded potato, fried crisp."
+    },
+    {
+      "id": "honey",
+      "answer": "honey",
+      "category": "pantry",
+      "description": "Sticky, from bees."
+    },
+    {
+      "id": "honeydew",
+      "answer": "honeydew",
+      "category": "fruit",
+      "description": "Pale green melon."
+    },
+    {
+      "id": "hot-and-sour-soup",
+      "answer": "hot and sour soup",
+      "category": "soup",
+      "description": "Spicy, tart, with tofu."
+    },
+    {
+      "id": "hot-chocolate",
+      "answer": "hot chocolate",
+      "category": "drink",
+      "description": "Warm cocoa."
+    },
+    {
+      "id": "hot-dog",
+      "answer": "hot dog",
+      "category": "dish",
+      "description": "Sausage in a long bun."
+    },
+    {
+      "id": "hot-sauce",
+      "answer": "hot sauce",
+      "category": "condiment",
+      "description": "Shake it on eggs."
+    }
+  ]
+}

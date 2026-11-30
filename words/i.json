@@ -1,0 +1,41 @@
+{
+  "letter": "i",
+  "words": [
+    {
+      "id": "ice-cream",
+      "answer": "ice cream",
+      "category": "dessert",
+      "description": "Frozen scoop."
+    },
+    {
+      "id": "ice-cream-sandwich",
+      "answer": "ice cream sandwich",
+      "category": "dessert",
+      "description": "Frozen slab between cookies."
+    },
+    {
+      "id": "iced-coffee",
+      "answer": "iced coffee",
+      "category": "drink",
+      "description": "Over ice, with milk."
+    },
+    {
+      "id": "iced-tea",
+      "answer": "iced tea",
+      "category": "drink",
+      "description": "Brewed, chilled, over ice."
+    },
+    {
+      "id": "italian-dressing",
+      "answer": "italian dressing",
+      "category": "condiment",
+      "description": "Bottled oil and vinegar."
+    },
+    {
+      "id": "italian-sausage",
+      "answer": "italian sausage",
+      "category": "meat",
+      "description": "A sweet or hot link."
+    }
+  ]
+}

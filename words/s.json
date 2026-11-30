@@ -1,0 +1,263 @@
+{
+  "letter": "s",
+  "words": [
+    {
+      "id": "sage",
+      "answer": "sage",
+      "category": "herb",
+      "description": "Gray green, with poultry."
+    },
+    {
+      "id": "salami",
+      "answer": "salami",
+      "category": "meat",
+      "description": "Dry cured, sliced thin."
+    },
+    {
+      "id": "salmon",
+      "answer": "salmon",
+      "category": "seafood",
+      "description": "Pink. Grilled or smoked."
+    },
+    {
+      "id": "salsa",
+      "answer": "salsa",
+      "category": "condiment",
+      "description": "For chips."
+    },
+    {
+      "id": "salt",
+      "answer": "salt",
+      "category": "pantry",
+      "description": "By the stove."
+    },
+    {
+      "id": "samosa",
+      "answer": "samosa",
+      "category": "appetizer",
+      "description": "Fried triangle, spiced potato."
+    },
+    {
+      "id": "sardines",
+      "answer": "sardines",
+      "category": "seafood",
+      "description": "Small fish in a tin."
+    },
+    {
+      "id": "sausage",
+      "answer": "sausage",
+      "category": "meat",
+      "description": "Links or patties."
+    },
+    {
+      "id": "scallops",
+      "answer": "scallops",
+      "category": "seafood",
+      "description": "Sweet rounds, seared."
+    },
+    {
+      "id": "scrambled-eggs",
+      "answer": "scrambled eggs",
+      "category": "breakfast",
+      "description": "Soft, stirred in a pan."
+    },
+    {
+      "id": "shallot",
+      "answer": "shallot",
+      "category": "vegetable",
+      "description": "Small and mild."
+    },
+    {
+      "id": "shawarma",
+      "answer": "shawarma",
+      "category": "dish",
+      "description": "Shaved off a spit."
+    },
+    {
+      "id": "shepherds-pie",
+      "answer": "shepherds pie",
+      "category": "dish",
+      "description": "Meat under mashed potato."
+    },
+    {
+      "id": "shrimp",
+      "answer": "shrimp",
+      "category": "seafood",
+      "description": "Curved. Boiled or grilled."
+    },
+    {
+      "id": "shrimp-cocktail",
+      "answer": "shrimp cocktail",
+      "category": "appetizer",
+      "description": "Chilled, with a red dip."
+    },
+    {
+      "id": "shrimp-scampi",
+      "answer": "shrimp scampi",
+      "category": "dish",
+      "description": "Garlic, butter, and lemon."
+    },
+    {
+      "id": "sloppy-joe",
+      "answer": "sloppy joe",
+      "category": "sandwich",
+      "description": "Tangy meat on a bun."
+    },
+    {
+      "id": "smoothie",
+      "answer": "smoothie",
+      "category": "drink",
+      "description": "Blended fruit."
+    },
+    {
+      "id": "snickerdoodle",
+      "answer": "snickerdoodle",
+      "category": "dessert",
+      "description": "Soft, rolled in cinnamon."
+    },
+    {
+      "id": "snow-cone",
+      "answer": "snow cone",
+      "category": "snack",
+      "description": "Ice and syrup."
+    },
+    {
+      "id": "soda",
+      "answer": "soda",
+      "category": "drink",
+      "description": "Sweet and fizzy."
+    },
+    {
+      "id": "sorbet",
+      "answer": "sorbet",
+      "category": "dessert",
+      "description": "Frozen fruit, no dairy."
+    },
+    {
+      "id": "sour-cream",
+      "answer": "sour cream",
+      "category": "dairy",
+      "description": "A tangy dollop."
+    },
+    {
+      "id": "sourdough",
+      "answer": "sourdough",
+      "category": "bread",
+      "description": "A tangy loaf."
+    },
+    {
+      "id": "soy-sauce",
+      "answer": "soy sauce",
+      "category": "condiment",
+      "description": "Dark and salty."
+    },
+    {
+      "id": "spaghetti",
+      "answer": "spaghetti",
+      "category": "dish",
+      "description": "Long noodles, red sauce."
+    },
+    {
+      "id": "spaghetti-and-meatballs",
+      "answer": "spaghetti and meatballs",
+      "category": "dish",
+      "description": "Long noodles and rounds of meat."
+    },
+    {
+      "id": "sparkling-water",
+      "answer": "sparkling water",
+      "category": "drink",
+      "description": "Just bubbles."
+    },
+    {
+      "id": "spinach",
+      "answer": "spinach",
+      "category": "vegetable",
+      "description": "Dark leaves, raw or cooked."
+    },
+    {
+      "id": "spinach-dip",
+      "answer": "spinach dip",
+      "category": "appetizer",
+      "description": "Creamy, with those leaves."
+    },
+    {
+      "id": "spring-roll",
+      "answer": "spring roll",
+      "category": "appetizer",
+      "description": "A thin vegetable wrapper."
+    },
+    {
+      "id": "steak",
+      "answer": "steak",
+      "category": "meat",
+      "description": "A thick cut, grilled."
+    },
+    {
+      "id": "strawberry",
+      "answer": "strawberry",
+      "category": "fruit",
+      "description": "Red, seeds on the outside."
+    },
+    {
+      "id": "street-corn",
+      "answer": "street corn",
+      "category": "side",
+      "description": "Grilled, with crema and cheese."
+    },
+    {
+      "id": "string-cheese",
+      "answer": "string cheese",
+      "category": "snack",
+      "description": "Peels into strands."
+    },
+    {
+      "id": "stuffing",
+      "answer": "stuffing",
+      "category": "side",
+      "description": "Seasoned bread cubes."
+    },
+    {
+      "id": "sugar",
+      "answer": "sugar",
+      "category": "pantry",
+      "description": "White, in the canister."
+    },
+    {
+      "id": "sundae",
+      "answer": "sundae",
+      "category": "dessert",
+      "description": "Scoops with sauce on top."
+    },
+    {
+      "id": "sushi",
+      "answer": "sushi",
+      "category": "dish",
+      "description": "Rice and fish, rolled."
+    },
+    {
+      "id": "sweet-potato",
+      "answer": "sweet potato",
+      "category": "vegetable",
+      "description": "Orange. Baked or fried."
+    },
+    {
+      "id": "sweet-potato-casserole",
+      "answer": "sweet potato casserole",
+      "category": "side",
+      "description": "Holiday mash with a crunchy top."
+    },
+    {
+      "id": "sweet-tea",
+      "answer": "sweet tea",
+      "category": "drink",
+      "description": "Iced, and full of sugar."
+    },
+    {
+      "id": "swiss-cheese",
+      "answer": "swiss cheese",
+      "category": "dairy",
+      "description": "Mild, with holes."
+    }
+  ]
+}

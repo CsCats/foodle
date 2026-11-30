@@ -1,0 +1,149 @@
+{
+  "letter": "t",
+  "words": [
+    {
+      "id": "taco",
+      "answer": "taco",
+      "category": "dish",
+      "description": "Folded, with meat and salsa."
+    },
+    {
+      "id": "tamale",
+      "answer": "tamale",
+      "category": "dish",
+      "description": "Steamed in a husk."
+    },
+    {
+      "id": "tangerine",
+      "answer": "tangerine",
+      "category": "fruit",
+      "description": "Small and easy to peel."
+    },
+    {
+      "id": "tater-tots",
+      "answer": "tater tots",
+      "category": "side",
+      "description": "Crispy potato cylinders."
+    },
+    {
+      "id": "tea",
+      "answer": "tea",
+      "category": "drink",
+      "description": "Leaves in hot water."
+    },
+    {
+      "id": "tempura",
+      "answer": "tempura",
+      "category": "appetizer",
+      "description": "Light crisp batter."
+    },
+    {
+      "id": "teriyaki-chicken",
+      "answer": "teriyaki chicken",
+      "category": "dish",
+      "description": "Sweet glazed pieces."
+    },
+    {
+      "id": "tilapia",
+      "answer": "tilapia",
+      "category": "seafood",
+      "description": "Mild white fish from the store."
+    },
+    {
+      "id": "tiramisu",
+      "answer": "tiramisu",
+      "category": "dessert",
+      "description": "Coffee soaked and creamy."
+    },
+    {
+      "id": "toast",
+      "answer": "toast",
+      "category": "breakfast",
+      "description": "Browned bread."
+    },
+    {
+      "id": "tomato",
+      "answer": "tomato",
+      "category": "vegetable",
+      "description": "Red. Sliced or cooked down."
+    },
+    {
+      "id": "tomato-sauce",
+      "answer": "tomato sauce",
+      "category": "pantry",
+      "description": "The red base for pasta."
+    },
+    {
+      "id": "tomato-soup",
+      "answer": "tomato soup",
+      "category": "soup",
+      "description": "A smooth red bowl."
+    },
+    {
+      "id": "tortellini",
+      "answer": "tortellini",
+      "category": "dish",
+      "description": "Small stuffed rings."
+    },
+    {
+      "id": "tortilla",
+      "answer": "tortilla",
+      "category": "bread",
+      "description": "Round and flat."
+    },
+    {
+      "id": "tortilla-chips",
+      "answer": "tortilla chips",
+      "category": "snack",
+      "description": "Crisp triangles."
+    },
+    {
+      "id": "trail-mix",
+      "answer": "trail mix",
+      "category": "snack",
+      "description": "Nuts and dried fruit."
+    },
+    {
+      "id": "trout",
+      "answer": "trout",
+      "category": "seafood",
+      "description": "Fried whole."
+    },
+    {
+      "id": "tuna",
+      "answer": "tuna",
+      "category": "seafood",
+      "description": "From a can, or a steak."
+    },
+    {
+      "id": "tuna-melt",
+      "answer": "tuna melt",
+      "category": "sandwich",
+      "description": "Toasted, with cheese."
+    },
+    {
+      "id": "tuna-salad",
+      "answer": "tuna salad",
+      "category": "salad",
+      "description": "Canned, mixed with mayo."
+    },
+    {
+      "id": "tuna-sandwich",
+      "answer": "tuna sandwich",
+      "category": "sandwich",
+      "description": "That salad between bread."
+    },
+    {
+      "id": "turkey",
+      "answer": "turkey",
+      "category": "meat",
+      "description": "The Thanksgiving bird."
+    },
+    {
+      "id": "turkey-sandwich",
+      "answer": "turkey sandwich",
+      "category": "sandwich",
+      "description": "Sliced bird on bread."
+    }
+  ]
+}

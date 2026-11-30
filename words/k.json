@@ -1,0 +1,41 @@
+{
+  "letter": "k",
+  "words": [
+    {
+      "id": "kale",
+      "answer": "kale",
+      "category": "vegetable",
+      "description": "Curly dark leaves."
+    },
+    {
+      "id": "ketchup",
+      "answer": "ketchup",
+      "category": "condiment",
+      "description": "The red bottle by the fries."
+    },
+    {
+      "id": "key-lime-pie",
+      "answer": "key lime pie",
+      "category": "dessert",
+      "description": "Tart Florida custard."
+    },
+    {
+      "id": "kimchi",
+      "answer": "kimchi",
+      "category": "side",
+      "description": "Spicy fermented cabbage."
+    },
+    {
+      "id": "kiwi",
+      "answer": "kiwi",
+      "category": "fruit",
+      "description": "Brown fuzz, green inside."
+    },
+    {
+      "id": "kung-pao-chicken",
+      "answer": "kung pao chicken",
+      "category": "dish",
+      "description": "Spicy stir fry with nuts."
+    }
+  ]
+}

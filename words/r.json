@@ -1,0 +1,131 @@
+{
+  "letter": "r",
+  "words": [
+    {
+      "id": "radish",
+      "answer": "radish",
+      "category": "vegetable",
+      "description": "Small, peppery, red and white."
+    },
+    {
+      "id": "raisin",
+      "answer": "raisin",
+      "category": "fruit",
+      "description": "A dried grape."
+    },
+    {
+      "id": "ranch-dressing",
+      "answer": "ranch dressing",
+      "category": "condiment",
+      "description": "Creamy herb bottle."
+    },
+    {
+      "id": "raspberry",
+      "answer": "raspberry",
+      "category": "fruit",
+      "description": "Red, made of tiny beads."
+    },
+    {
+      "id": "ravioli",
+      "answer": "ravioli",
+      "category": "dish",
+      "description": "Stuffed pasta pillows."
+    },
+    {
+      "id": "red-velvet-cake",
+      "answer": "red velvet cake",
+      "category": "dessert",
+      "description": "Crimson layers, tangy frosting."
+    },
+    {
+      "id": "refried-beans",
+      "answer": "refried beans",
+      "category": "side",
+      "description": "Mashed, on the side."
+    },
+    {
+      "id": "reuben",
+      "answer": "reuben",
+      "category": "sandwich",
+      "description": "Corned beef and sauerkraut on rye."
+    },
+    {
+      "id": "ribeye",
+      "answer": "ribeye",
+      "category": "meat",
+      "description": "A marbled steak."
+    },
+    {
+      "id": "ribs",
+      "answer": "ribs",
+      "category": "meat",
+      "description": "Smoked until the meat pulls off."
+    },
+    {
+      "id": "rice",
+      "answer": "rice",
+      "category": "pantry",
+      "description": "Steamed, under a stir fry."
+    },
+    {
+      "id": "rice-and-beans",
+      "answer": "rice and beans",
+      "category": "dish",
+      "description": "Grains and legumes on a plate."
+    },
+    {
+      "id": "rice-cakes",
+      "answer": "rice cakes",
+      "category": "snack",
+      "description": "Dry puffed rounds."
+    },
+    {
+      "id": "rice-pudding",
+      "answer": "rice pudding",
+      "category": "dessert",
+      "description": "Sweet grain porridge."
+    },
+    {
+      "id": "ricotta",
+      "answer": "ricotta",
+      "category": "dairy",
+      "description": "Fresh and milky."
+    },
+    {
+      "id": "risotto",
+      "answer": "risotto",
+      "category": "dish",
+      "description": "Rice stirred with broth."
+    },
+    {
+      "id": "roast-beef",
+      "answer": "roast beef",
+      "category": "meat",
+      "description": "Sliced hot or cold."
+    },
+    {
+      "id": "roast-beef-sandwich",
+      "answer": "roast beef sandwich",
+      "category": "sandwich",
+      "description": "Sliced meat on a roll."
+    },
+    {
+      "id": "root-beer",
+      "answer": "root beer",
+      "category": "drink",
+      "description": "Sweet and foamy."
+    },
+    {
+      "id": "rosemary",
+      "answer": "rosemary",
+      "category": "herb",
+      "description": "Piney needles."
+    },
+    {
+      "id": "rotisserie-chicken",
+      "answer": "rotisserie chicken",
+      "category": "dish",
+      "description": "A whole bird, hot at the store."
+    }
+  ]
+}

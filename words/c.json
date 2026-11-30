@@ -1,0 +1,503 @@
+{
+  "letter": "c",
+  "words": [
+    {
+      "id": "cabbage",
+      "answer": "cabbage",
+      "category": "vegetable",
+      "description": "A dense head of leaves."
+    },
+    {
+      "id": "caesar-salad",
+      "answer": "caesar salad",
+      "category": "salad",
+      "description": "Romaine, croutons, garlicky dressing."
+    },
+    {
+      "id": "cake",
+      "answer": "cake",
+      "category": "dessert",
+      "description": "Frosted, for birthdays."
+    },
+    {
+      "id": "calamari",
+      "answer": "calamari",
+      "category": "seafood",
+      "description": "Fried squid rings."
+    },
+    {
+      "id": "california-roll",
+      "answer": "california roll",
+      "category": "dish",
+      "description": "Crab, avocado, and cucumber."
+    },
+    {
+      "id": "calzone",
+      "answer": "calzone",
+      "category": "dish",
+      "description": "Folded dough, baked like a pocket."
+    },
+    {
+      "id": "candy-corn",
+      "answer": "candy corn",
+      "category": "snack",
+      "description": "Three color Halloween kernels."
+    },
+    {
+      "id": "cantaloupe",
+      "answer": "cantaloupe",
+      "category": "fruit",
+      "description": "Netted melon, orange inside."
+    },
+    {
+      "id": "cappuccino",
+      "answer": "cappuccino",
+      "category": "drink",
+      "description": "Small coffee under thick foam."
+    },
+    {
+      "id": "caramel",
+      "answer": "caramel",
+      "category": "dessert",
+      "description": "Cooked sugar, chewy or sticky."
+    },
+    {
+      "id": "carbonara",
+      "answer": "carbonara",
+      "category": "dish",
+      "description": "Pasta, egg, pork, sharp cheese."
+    },
+    {
+      "id": "carrot",
+      "answer": "carrot",
+      "category": "vegetable",
+      "description": "Orange root, raw or roasted."
+    },
+    {
+      "id": "carrot-cake",
+      "answer": "carrot cake",
+      "category": "dessert",
+      "description": "Spiced, with tangy frosting."
+    },
+    {
+      "id": "cashews",
+      "answer": "cashews",
+      "category": "snack",
+      "description": "Curved and buttery."
+    },
+    {
+      "id": "catfish",
+      "answer": "catfish",
+      "category": "seafood",
+      "description": "Mild, cornmeal fried."
+    },
+    {
+      "id": "cauliflower",
+      "answer": "cauliflower",
+      "category": "vegetable",
+      "description": "Pale and bumpy."
+    },
+    {
+      "id": "cayenne",
+      "answer": "cayenne",
+      "category": "pantry",
+      "description": "Hot red powder."
+    },
+    {
+      "id": "celery",
+      "answer": "celery",
+      "category": "vegetable",
+      "description": "Crunchy stalks for dip."
+    },
+    {
+      "id": "cereal",
+      "answer": "cereal",
+      "category": "breakfast",
+      "description": "Flakes or loops in a bowl."
+    },
+    {
+      "id": "champagne",
+      "answer": "champagne",
+      "category": "drink",
+      "description": "Bubbly, for a toast."
+    },
+    {
+      "id": "cheddar",
+      "answer": "cheddar",
+      "category": "dairy",
+      "description": "Mild to extra sharp."
+    },
+    {
+      "id": "cheese",
+      "answer": "cheese",
+      "category": "dairy",
+      "description": "The whole family, from milk."
+    },
+    {
+      "id": "cheese-puffs",
+      "answer": "cheese puffs",
+      "category": "snack",
+      "description": "Airy orange curls."
+    },
+    {
+      "id": "cheeseburger",
+      "answer": "cheeseburger",
+      "category": "dish",
+      "description": "Patty, bun, melted slice."
+    },
+    {
+      "id": "cheesecake",
+      "answer": "cheesecake",
+      "category": "dessert",
+      "description": "Dense, on a graham crust."
+    },
+    {
+      "id": "cherry",
+      "answer": "cherry",
+      "category": "fruit",
+      "description": "Small, red, with a pit."
+    },
+    {
+      "id": "cherry-pie",
+      "answer": "cherry pie",
+      "category": "dessert",
+      "description": "Baked crust, pitted red filling."
+    },
+    {
+      "id": "chicken",
+      "answer": "chicken",
+      "category": "meat",
+      "description": "Roasted, grilled, or in pieces."
+    },
+    {
+      "id": "chicken-and-waffles",
+      "answer": "chicken and waffles",
+      "category": "breakfast",
+      "description": "Crispy bird on a gridded cake."
+    },
+    {
+      "id": "chicken-broth",
+      "answer": "chicken broth",
+      "category": "pantry",
+      "description": "Savory liquid for soup."
+    },
+    {
+      "id": "chicken-fried-steak",
+      "answer": "chicken fried steak",
+      "category": "dish",
+      "description": "Breaded cutlet under peppery gravy."
+    },
+    {
+      "id": "chicken-noodle-soup",
+      "answer": "chicken noodle soup",
+      "category": "soup",
+      "description": "Broth, pasta strands, shredded bird."
+    },
+    {
+      "id": "chicken-nuggets",
+      "answer": "chicken nuggets",
+      "category": "dish",
+      "description": "Small breaded bites."
+    },
+    {
+      "id": "chicken-parmesan",
+      "answer": "chicken parmesan",
+      "category": "dish",
+      "description": "Breaded cutlet, red sauce, melted top."
+    },
+    {
+      "id": "chicken-pot-pie",
+      "answer": "chicken pot pie",
+      "category": "dish",
+      "description": "Bird and vegetables under a pastry lid."
+    },
+    {
+      "id": "chicken-salad",
+      "answer": "chicken salad",
+      "category": "salad",
+      "description": "Chopped bird in a creamy dressing."
+    },
+    {
+      "id": "chicken-tenders",
+      "answer": "chicken tenders",
+      "category": "dish",
+      "description": "Long breaded strips."
+    },
+    {
+      "id": "chicken-tikka-masala",
+      "answer": "chicken tikka masala",
+      "category": "dish",
+      "description": "Spiced pieces in creamy tomato sauce."
+    },
+    {
+      "id": "chicken-wings",
+      "answer": "chicken wings",
+      "category": "dish",
+      "description": "Served with a dip."
+    },
+    {
+      "id": "chili",
+      "answer": "chili",
+      "category": "soup",
+      "description": "Thick and spicy, meat and beans."
+    },
+    {
+      "id": "chocolate",
+      "answer": "chocolate",
+      "category": "dessert",
+      "description": "Cocoa, as a bar or melted."
+    },
+    {
+      "id": "chocolate-chip-cookie",
+      "answer": "chocolate chip cookie",
+      "category": "dessert",
+      "description": "Soft round with cocoa chunks."
+    },
+    {
+      "id": "chocolate-milk",
+      "answer": "chocolate milk",
+      "category": "drink",
+      "description": "Cold cocoa drink."
+    },
+    {
+      "id": "chow-mein",
+      "answer": "chow mein",
+      "category": "dish",
+      "description": "Stir fried noodles."
+    },
+    {
+      "id": "churro",
+      "answer": "churro",
+      "category": "dessert",
+      "description": "Fried stick in cinnamon sugar."
+    },
+    {
+      "id": "cilantro",
+      "answer": "cilantro",
+      "category": "herb",
+      "description": "Bright leaves for salsa."
+    },
+    {
+      "id": "cinnamon",
+      "answer": "cinnamon",
+      "category": "pantry",
+      "description": "Brown spice for toast."
+    },
+    {
+      "id": "cinnamon-roll",
+      "answer": "cinnamon roll",
+      "category": "dessert",
+      "description": "Swirled bun with icing."
+    },
+    {
+      "id": "clam",
+      "answer": "clam",
+      "category": "seafood",
+      "description": "Steamed, fried, or in chowder."
+    },
+    {
+      "id": "clam-chowder",
+      "answer": "clam chowder",
+      "category": "soup",
+      "description": "Creamy, with potato."
+    },
+    {
+      "id": "club-sandwich",
+      "answer": "club sandwich",
+      "category": "sandwich",
+      "description": "Double decker, with bacon."
+    },
+    {
+      "id": "cobb-salad",
+      "answer": "cobb salad",
+      "category": "salad",
+      "description": "Greens, bacon, egg, avocado."
+    },
+    {
+      "id": "coconut",
+      "answer": "coconut",
+      "category": "fruit",
+      "description": "Hard shell, sweet water inside."
+    },
+    {
+      "id": "cod",
+      "answer": "cod",
+      "category": "seafood",
+      "description": "Mild white fish."
+    },
+    {
+      "id": "coffee",
+      "answer": "coffee",
+      "category": "drink",
+      "description": "The morning brew."
+    },
+    {
+      "id": "coffee-cake",
+      "answer": "coffee cake",
+      "category": "dessert",
+      "description": "Breakfast bake with a streusel top."
+    },
+    {
+      "id": "cola",
+      "answer": "cola",
+      "category": "drink",
+      "description": "Dark, sweet, and fizzy."
+    },
+    {
+      "id": "cold-brew",
+      "answer": "cold brew",
+      "category": "drink",
+      "description": "Steeped in cool water."
+    },
+    {
+      "id": "coleslaw",
+      "answer": "coleslaw",
+      "category": "side",
+      "description": "Shredded cabbage, creamy or tangy."
+    },
+    {
+      "id": "collard-greens",
+      "answer": "collard greens",
+      "category": "vegetable",
+      "description": "Southern leaves, cooked soft."
+    },
+    {
+      "id": "cookie",
+      "answer": "cookie",
+      "category": "dessert",
+      "description": "Small, crisp or chewy."
+    },
+    {
+      "id": "corn",
+      "answer": "corn",
+      "category": "vegetable",
+      "description": "On the cob, or cut off."
+    },
+    {
+      "id": "corn-dog",
+      "answer": "corn dog",
+      "category": "dish",
+      "description": "Sausage on a stick, battered."
+    },
+    {
+      "id": "cornbread",
+      "answer": "cornbread",
+      "category": "bread",
+      "description": "Crumbly and golden."
+    },
+    {
+      "id": "corned-beef",
+      "answer": "corned beef",
+      "category": "meat",
+      "description": "Salt cured, from the deli."
+    },
+    {
+      "id": "cottage-cheese",
+      "answer": "cottage cheese",
+      "category": "dairy",
+      "description": "Lumpy curds in a tub."
+    },
+    {
+      "id": "cotton-candy",
+      "answer": "cotton candy",
+      "category": "snack",
+      "description": "Spun sugar on a cone."
+    },
+    {
+      "id": "couscous",
+      "answer": "couscous",
+      "category": "side",
+      "description": "Tiny steamed grains."
+    },
+    {
+      "id": "crab",
+      "answer": "crab",
+      "category": "seafood",
+      "description": "Crack the shell."
+    },
+    {
+      "id": "crab-cake",
+      "answer": "crab cake",
+      "category": "dish",
+      "description": "A fried patty of that shellfish."
+    },
+    {
+      "id": "crackers",
+      "answer": "crackers",
+      "category": "snack",
+      "description": "Thin crisp squares."
+    },
+    {
+      "id": "cranberry",
+      "answer": "cranberry",
+      "category": "fruit",
+      "description": "Tart and red."
+    },
+    {
+      "id": "cranberry-juice",
+      "answer": "cranberry juice",
+      "category": "drink",
+      "description": "Tart red drink."
+    },
+    {
+      "id": "cranberry-sauce",
+      "answer": "cranberry sauce",
+      "category": "condiment",
+      "description": "Jellied, next to the holiday bird."
+    },
+    {
+      "id": "crawfish",
+      "answer": "crawfish",
+      "category": "seafood",
+      "description": "Boiled spicy."
+    },
+    {
+      "id": "cream-cheese",
+      "answer": "cream cheese",
+      "category": "dairy",
+      "description": "Soft spread for a bagel."
+    },
+    {
+      "id": "cream-puff",
+      "answer": "cream puff",
+      "category": "dessert",
+      "description": "Light shell, custard inside."
+    },
+    {
+      "id": "creme-brulee",
+      "answer": "creme brulee",
+      "category": "dessert",
+      "description": "Custard with a torched sugar lid."
+    },
+    {
+      "id": "crepe",
+      "answer": "crepe",
+      "category": "dessert",
+      "description": "Thin, folded, sweet or savory."
+    },
+    {
+      "id": "croissant",
+      "answer": "croissant",
+      "category": "bread",
+      "description": "Flaky and buttery."
+    },
+    {
+      "id": "cuban-sandwich",
+      "answer": "cuban sandwich",
+      "category": "sandwich",
+      "description": "Pressed, with pork, ham, and pickles."
+    },
+    {
+      "id": "cucumber",
+      "answer": "cucumber",
+      "category": "vegetable",
+      "description": "Cool and watery."
+    },
+    {
+      "id": "cupcake",
+      "answer": "cupcake",
+      "category": "dessert",
+      "description": "One serving, paper liner, frosting."
+    }
+  ]
+}

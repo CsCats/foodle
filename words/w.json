@@ -1,0 +1,59 @@
+{
+  "letter": "w",
+  "words": [
+    {
+      "id": "waffles",
+      "answer": "waffles",
+      "category": "breakfast",
+      "description": "Gridded, for syrup."
+    },
+    {
+      "id": "walnuts",
+      "answer": "walnuts",
+      "category": "snack",
+      "description": "Ridged, a little bitter."
+    },
+    {
+      "id": "water",
+      "answer": "water",
+      "category": "drink",
+      "description": "The plain one."
+    },
+    {
+      "id": "watermelon",
+      "answer": "watermelon",
+      "category": "fruit",
+      "description": "Huge, red, with black seeds."
+    },
+    {
+      "id": "whipped-cream",
+      "answer": "whipped cream",
+      "category": "dessert",
+      "description": "The soft topping."
+    },
+    {
+      "id": "white-bread",
+      "answer": "white bread",
+      "category": "bread",
+      "description": "The soft pale loaf."
+    },
+    {
+      "id": "whole-wheat-bread",
+      "answer": "whole wheat bread",
+      "category": "bread",
+      "description": "The denser sandwich loaf."
+    },
+    {
+      "id": "wine",
+      "answer": "wine",
+      "category": "drink",
+      "description": "Red or white."
+    },
+    {
+      "id": "wonton-soup",
+      "answer": "wonton soup",
+      "category": "soup",
+      "description": "Broth and dumplings."
+    }
+  ]
+}

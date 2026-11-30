@@ -1,0 +1,29 @@
+{
+  "letter": "j",
+  "words": [
+    {
+      "id": "jalapeno",
+      "answer": "jalapeno",
+      "category": "vegetable",
+      "description": "Medium hot green chile."
+    },
+    {
+      "id": "jambalaya",
+      "answer": "jambalaya",
+      "category": "dish",
+      "description": "Rice and sausage, one pot."
+    },
+    {
+      "id": "jello",
+      "answer": "jello",
+      "category": "dessert",
+      "description": "Wobbly, from a box."
+    },
+    {
+      "id": "jelly",
+      "answer": "jelly",
+      "category": "condiment",
+      "description": "Smooth fruit spread."
+    }
+  ]
+}

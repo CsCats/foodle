@@ -1,0 +1,77 @@
+{
+  "letter": "o",
+  "words": [
+    {
+      "id": "oatmeal",
+      "answer": "oatmeal",
+      "category": "breakfast",
+      "description": "Hot oats in a bowl."
+    },
+    {
+      "id": "okra",
+      "answer": "okra",
+      "category": "vegetable",
+      "description": "Green pods, fried or in gumbo."
+    },
+    {
+      "id": "olive",
+      "answer": "olive",
+      "category": "condiment",
+      "description": "Brined, green or black."
+    },
+    {
+      "id": "olive-oil",
+      "answer": "olive oil",
+      "category": "pantry",
+      "description": "Cooking fat from that fruit."
+    },
+    {
+      "id": "omelet",
+      "answer": "omelet",
+      "category": "breakfast",
+      "description": "Folded around a filling."
+    },
+    {
+      "id": "onion",
+      "answer": "onion",
+      "category": "vegetable",
+      "description": "The bulb that starts the pan."
+    },
+    {
+      "id": "onion-rings",
+      "answer": "onion rings",
+      "category": "side",
+      "description": "Battered slices, fried."
+    },
+    {
+      "id": "orange",
+      "answer": "orange",
+      "category": "fruit",
+      "description": "Peel it."
+    },
+    {
+      "id": "orange-chicken",
+      "answer": "orange chicken",
+      "category": "dish",
+      "description": "Battered bites in a sticky sauce."
+    },
+    {
+      "id": "orange-juice",
+      "answer": "orange juice",
+      "category": "drink",
+      "description": "The breakfast glass."
+    },
+    {
+      "id": "oregano",
+      "answer": "oregano",
+      "category": "herb",
+      "description": "Dried, for pizza sauce."
+    },
+    {
+      "id": "oysters",
+      "answer": "oysters",
+      "category": "seafood",
+      "description": "Raw on the half shell."
+    }
+  ]
+}

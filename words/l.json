@@ -1,0 +1,77 @@
+{
+  "letter": "l",
+  "words": [
+    {
+      "id": "lamb",
+      "answer": "lamb",
+      "category": "meat",
+      "description": "Chops, roast, or ground."
+    },
+    {
+      "id": "lasagna",
+      "answer": "lasagna",
+      "category": "dish",
+      "description": "Layered pasta, sauce, and cheese."
+    },
+    {
+      "id": "latte",
+      "answer": "latte",
+      "category": "drink",
+      "description": "Espresso with a lot of steamed milk."
+    },
+    {
+      "id": "lemon",
+      "answer": "lemon",
+      "category": "fruit",
+      "description": "Sour yellow citrus."
+    },
+    {
+      "id": "lemon-meringue-pie",
+      "answer": "lemon meringue pie",
+      "category": "dessert",
+      "description": "Tart yellow custard, toasted top."
+    },
+    {
+      "id": "lemonade",
+      "answer": "lemonade",
+      "category": "drink",
+      "description": "Sweet tart pitcher drink."
+    },
+    {
+      "id": "lettuce",
+      "answer": "lettuce",
+      "category": "vegetable",
+      "description": "Salad leaves."
+    },
+    {
+      "id": "lime",
+      "answer": "lime",
+      "category": "fruit",
+      "description": "Small sour green citrus."
+    },
+    {
+      "id": "lo-mein",
+      "answer": "lo mein",
+      "category": "dish",
+      "description": "Soft noodles, light sauce."
+    },
+    {
+      "id": "lobster",
+      "answer": "lobster",
+      "category": "seafood",
+      "description": "Sweet tail and claws."
+    },
+    {
+      "id": "lobster-roll",
+      "answer": "lobster roll",
+      "category": "sandwich",
+      "description": "That meat in a split bun."
+    },
+    {
+      "id": "lollipop",
+      "answer": "lollipop",
+      "category": "snack",
+      "description": "Hard candy on a stick."
+    }
+  ]
+}

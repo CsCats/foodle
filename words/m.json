@@ -1,0 +1,143 @@
+{
+  "letter": "m",
+  "words": [
+    {
+      "id": "mac-and-cheese",
+      "answer": "mac and cheese",
+      "category": "dish",
+      "description": "Elbows in a cheddar sauce."
+    },
+    {
+      "id": "mango",
+      "answer": "mango",
+      "category": "fruit",
+      "description": "Juicy, with a flat pit."
+    },
+    {
+      "id": "maple-syrup",
+      "answer": "maple syrup",
+      "category": "condiment",
+      "description": "Amber, for pancakes."
+    },
+    {
+      "id": "margarita",
+      "answer": "margarita",
+      "category": "drink",
+      "description": "Salt rim, tequila, and lime."
+    },
+    {
+      "id": "marshmallow",
+      "answer": "marshmallow",
+      "category": "snack",
+      "description": "Soft and white. Toast it."
+    },
+    {
+      "id": "mashed-potatoes",
+      "answer": "mashed potatoes",
+      "category": "side",
+      "description": "Whipped with butter."
+    },
+    {
+      "id": "mayonnaise",
+      "answer": "mayonnaise",
+      "category": "condiment",
+      "description": "Thick white spread."
+    },
+    {
+      "id": "meatball-sub",
+      "answer": "meatball sub",
+      "category": "sandwich",
+      "description": "Rounds in red sauce on a long roll."
+    },
+    {
+      "id": "meatballs",
+      "answer": "meatballs",
+      "category": "meat",
+      "description": "Ground meat in sauce."
+    },
+    {
+      "id": "meatloaf",
+      "answer": "meatloaf",
+      "category": "dish",
+      "description": "Ground meat in a loaf pan."
+    },
+    {
+      "id": "milk",
+      "answer": "milk",
+      "category": "drink",
+      "description": "White, on cereal."
+    },
+    {
+      "id": "milkshake",
+      "answer": "milkshake",
+      "category": "drink",
+      "description": "Thick. Needs a straw."
+    },
+    {
+      "id": "mimosa",
+      "answer": "mimosa",
+      "category": "drink",
+      "description": "Bubbly, with orange juice."
+    },
+    {
+      "id": "minestrone",
+      "answer": "minestrone",
+      "category": "soup",
+      "description": "Vegetables, beans, a little pasta."
+    },
+    {
+      "id": "mint",
+      "answer": "mint",
+      "category": "herb",
+      "description": "Cool leaves."
+    },
+    {
+      "id": "miso-soup",
+      "answer": "miso soup",
+      "category": "soup",
+      "description": "Light broth from soybean paste."
+    },
+    {
+      "id": "mixed-nuts",
+      "answer": "mixed nuts",
+      "category": "snack",
+      "description": "A few kinds in one can."
+    },
+    {
+      "id": "mozzarella",
+      "answer": "mozzarella",
+      "category": "dairy",
+      "description": "Mild and stretchy."
+    },
+    {
+      "id": "mozzarella-sticks",
+      "answer": "mozzarella sticks",
+      "category": "appetizer",
+      "description": "Breaded, fried, red sauce."
+    },
+    {
+      "id": "muffin",
+      "answer": "muffin",
+      "category": "breakfast",
+      "description": "Baked in a cup."
+    },
+    {
+      "id": "mushroom",
+      "answer": "mushroom",
+      "category": "vegetable",
+      "description": "On pizza."
+    },
+    {
+      "id": "mussels",
+      "answer": "mussels",
+      "category": "seafood",
+      "description": "Dark shells, steamed open."
+    },
+    {
+      "id": "mustard",
+      "answer": "mustard",
+      "category": "condiment",
+      "description": "Yellow or brown, for hot dogs."
+    }
+  ]
+}

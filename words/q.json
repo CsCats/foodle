@@ -1,0 +1,23 @@
+{
+  "letter": "q",
+  "words": [
+    {
+      "id": "quesadilla",
+      "answer": "quesadilla",
+      "category": "dish",
+      "description": "Toasted tortilla, melted cheese."
+    },
+    {
+      "id": "queso",
+      "answer": "queso",
+      "category": "condiment",
+      "description": "Warm cheese dip."
+    },
+    {
+      "id": "quiche",
+      "answer": "quiche",
+      "category": "dish",
+      "description": "Egg custard in a crust."
+    }
+  ]
+}

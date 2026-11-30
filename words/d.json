@@ -1,0 +1,41 @@
+{
+  "letter": "d",
+  "words": [
+    {
+      "id": "date",
+      "answer": "date",
+      "category": "fruit",
+      "description": "Very sweet and wrinkled."
+    },
+    {
+      "id": "deviled-eggs",
+      "answer": "deviled eggs",
+      "category": "appetizer",
+      "description": "Halved, with a yolk filling."
+    },
+    {
+      "id": "dill",
+      "answer": "dill",
+      "category": "herb",
+      "description": "Feathery. Tastes like pickles."
+    },
+    {
+      "id": "donut",
+      "answer": "donut",
+      "category": "dessert",
+      "description": "Fried ring, glazed or filled."
+    },
+    {
+      "id": "duck",
+      "answer": "duck",
+      "category": "meat",
+      "description": "Richer bird, crisp skin."
+    },
+    {
+      "id": "dumplings",
+      "answer": "dumplings",
+      "category": "dish",
+      "description": "Stuffed dough, steamed or fried."
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "letter": "p",
+  "words": [
+    {
+      "id": "pad-thai",
+      "answer": "pad thai",
+      "category": "dish",
+      "description": "Rice noodles in a tangy sauce."
+    },
+    {
+      "id": "paella",
+      "answer": "paella",
+      "category": "dish",
+      "description": "A wide pan of saffron rice."
+    },
+    {
+      "id": "pancakes",
+      "answer": "pancakes",
+      "category": "breakfast",
+      "description": "A stack, with syrup."
+    },
+    {
+      "id": "papaya",
+      "answer": "papaya",
+      "category": "fruit",
+      "description": "Orange flesh, black seeds."
+    },
+    {
+      "id": "parmesan",
+      "answer": "parmesan",
+      "category": "dairy",
+      "description": "Hard, salty, grated."
+    },
+    {
+      "id": "parsley",
+      "answer": "parsley",
+      "category": "herb",
+      "description": "Mild green, chopped on top."
+    },
+    {
+      "id": "pasta",
+      "answer": "pasta",
+      "category": "pantry",
+      "description": "Boil it and sauce it."
+    },
+    {
+      "id": "pasta-salad",
+      "answer": "pasta salad",
+      "category": "salad",
+      "description": "Cold noodles, for a picnic."
+    },
+    {
+      "id": "pastrami",
+      "answer": "pastrami",
+      "category": "meat",
+      "description": "Spiced smoked beef, sliced thin."
+    },
+    {
+      "id": "peach",
+      "answer": "peach",
+      "category": "fruit",
+      "description": "Fuzzy and juicy."
+    },
+    {
+      "id": "peach-cobbler",
+      "answer": "peach cobbler",
+      "category": "dessert",
+      "description": "Baked fruit, biscuit top."
+    },
+    {
+      "id": "peanut-butter",
+      "answer": "peanut butter",
+      "category": "pantry",
+      "description": "Salty spread from ground nuts."
+    },
+    {
+      "id": "peanut-butter-and-jelly",
+      "answer": "peanut butter and jelly",
+      "category": "sandwich",
+      "description": "The lunchbox sandwich."
+    },
+    {
+      "id": "peanuts",
+      "answer": "peanuts",
+      "category": "snack",
+      "description": "The ballpark nut."
+    },
+    {
+      "id": "pear",
+      "answer": "pear",
+      "category": "fruit",
+      "description": "Sweet, narrow at the stem."
+    },
+    {
+      "id": "peas",
+      "answer": "peas",
+      "category": "vegetable",
+      "description": "Small round green ones."
+    },
+    {
+      "id": "pecan-pie",
+      "answer": "pecan pie",
+      "category": "dessert",
+      "description": "Gooey nuts in a shell."
+    },
+    {
+      "id": "pecans",
+      "answer": "pecans",
+      "category": "snack",
+      "description": "Buttery and ridged."
+    },
+    {
+      "id": "pepperoni",
+      "answer": "pepperoni",
+      "category": "meat",
+      "description": "Spicy circles on pizza."
+    },
+    {
+      "id": "philly-cheesesteak",
+      "answer": "philly cheesesteak",
+      "category": "sandwich",
+      "description": "Chopped beef and melted cheese."
+    },
+    {
+      "id": "pho",
+      "answer": "pho",
+      "category": "dish",
+      "description": "Noodle soup, clear broth."
+    },
+    {
+      "id": "pickle",
+      "answer": "pickle",
+      "category": "condiment",
+      "description": "A cured cucumber."
+    },
+    {
+      "id": "pineapple",
+      "answer": "pineapple",
+      "category": "fruit",
+      "description": "Spiky outside, yellow inside."
+    },
+    {
+      "id": "pistachios",
+      "answer": "pistachios",
+      "category": "snack",
+      "description": "Green nuts you crack open."
+    },
+    {
+      "id": "pita",
+      "answer": "pita",
+      "category": "bread",
+      "description": "Pocket bread."
+    },
+    {
+      "id": "pizza",
+      "answer": "pizza",
+      "category": "dish",
+      "description": "Round, with sauce and melted cheese."
+    },
+    {
+      "id": "plum",
+      "answer": "plum",
+      "category": "fruit",
+      "description": "Juicy, red or purple."
+    },
+    {
+      "id": "po-boy",
+      "answer": "po boy",
+      "category": "sandwich",
+      "description": "A long New Orleans roll."
+    },
+    {
+      "id": "poke-bowl",
+      "answer": "poke bowl",
+      "category": "dish",
+      "description": "Raw fish cubes over rice."
+    },
+    {
+      "id": "pomegranate",
+      "answer": "pomegranate",
+      "category": "fruit",
+      "description": "Packed with tart seeds."
+    },
+    {
+      "id": "popcorn",
+      "answer": "popcorn",
+      "category": "snack",
+      "description": "Buttered, for a movie."
+    },
+    {
+      "id": "pork",
+      "answer": "pork",
+      "category": "meat",
+      "description": "Chops, roasts, or ground."
+    },
+    {
+      "id": "pork-chop",
+      "answer": "pork chop",
+      "category": "meat",
+      "description": "A thick cut, pan fried."
+    },
+    {
+      "id": "pot-roast",
+      "answer": "pot roast",
+      "category": "dish",
+      "description": "Braised for hours."
+    },
+    {
+      "id": "potato",
+      "answer": "potato",
+      "category": "vegetable",
+      "description": "For fries, mash, or baking."
+    },
+    {
+      "id": "potato-chips",
+      "answer": "potato chips",
+      "category": "snack",
+      "description": "Thin and salty, from a bag."
+    },
+    {
+      "id": "potato-salad",
+      "answer": "potato salad",
+      "category": "salad",
+      "description": "Cold cubes in a creamy dressing."
+    },
+    {
+      "id": "potstickers",
+      "answer": "potstickers",
+      "category": "dish",
+      "description": "Crispy on the bottom."
+    },
+    {
+      "id": "pound-cake",
+      "answer": "pound cake",
+      "category": "dessert",
+      "description": "Dense buttery loaf."
+    },
+    {
+      "id": "poutine",
+      "answer": "poutine",
+      "category": "dish",
+      "description": "Fries, curds, and hot gravy."
+    },
+    {
+      "id": "powdered-sugar",
+      "answer": "powdered sugar",
+      "category": "pantry",
+      "description": "Fine white dust."
+    },
+    {
+      "id": "pretzels",
+      "answer": "pretzels",
+      "category": "snack",
+      "description": "Salty twists."
+    },
+    {
+      "id": "prune",
+      "answer": "prune",
+      "category": "fruit",
+      "description": "A dried plum."
+    },
+    {
+      "id": "pudding",
+      "answer": "pudding",
+      "category": "dessert",
+      "description": "Soft, in a cup."
+    },
+    {
+      "id": "pulled-pork",
+      "answer": "pulled pork",
+      "category": "dish",
+      "description": "Shredded, on a bun."
+    },
+    {
+      "id": "pumpkin",
+      "answer": "pumpkin",
+      "category": "vegetable",
+      "description": "Carved, or baked into pie."
+    },
+    {
+      "id": "pumpkin-bread",
+      "answer": "pumpkin bread",
+      "category": "dessert",
+      "description": "A spiced loaf."
+    },
+    {
+      "id": "pumpkin-pie",
+      "answer": "pumpkin pie",
+      "category": "dessert",
+      "description": "Spiced custard in a shell."
+    }
+  ]
+}

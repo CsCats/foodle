@@ -1,0 +1,149 @@
+{
+  "letter": "g",
+  "words": [
+    {
+      "id": "garlic",
+      "answer": "garlic",
+      "category": "vegetable",
+      "description": "Pungent bulb."
+    },
+    {
+      "id": "garlic-bread",
+      "answer": "garlic bread",
+      "category": "side",
+      "description": "Toasted, with that pungent bulb."
+    },
+    {
+      "id": "gelato",
+      "answer": "gelato",
+      "category": "dessert",
+      "description": "Dense Italian frozen scoop."
+    },
+    {
+      "id": "general-tso-chicken",
+      "answer": "general tso chicken",
+      "category": "dish",
+      "description": "Sweet sticky breaded takeout."
+    },
+    {
+      "id": "ginger",
+      "answer": "ginger",
+      "category": "pantry",
+      "description": "Spicy knobby root."
+    },
+    {
+      "id": "ginger-ale",
+      "answer": "ginger ale",
+      "category": "drink",
+      "description": "Pale spicy soda."
+    },
+    {
+      "id": "gouda",
+      "answer": "gouda",
+      "category": "dairy",
+      "description": "Smooth Dutch wedge."
+    },
+    {
+      "id": "graham-crackers",
+      "answer": "graham crackers",
+      "category": "snack",
+      "description": "Honey rectangles."
+    },
+    {
+      "id": "granola",
+      "answer": "granola",
+      "category": "breakfast",
+      "description": "Toasted oats and nuts."
+    },
+    {
+      "id": "granola-bar",
+      "answer": "granola bar",
+      "category": "snack",
+      "description": "Oats pressed into a pocket snack."
+    },
+    {
+      "id": "grape",
+      "answer": "grape",
+      "category": "fruit",
+      "description": "Small, in bunches."
+    },
+    {
+      "id": "grapefruit",
+      "answer": "grapefruit",
+      "category": "fruit",
+      "description": "Big, tart, eaten with a spoon."
+    },
+    {
+      "id": "gravy",
+      "answer": "gravy",
+      "category": "condiment",
+      "description": "Drippings over mash."
+    },
+    {
+      "id": "greek-salad",
+      "answer": "greek salad",
+      "category": "salad",
+      "description": "Tomato, cucumber, olives, and feta."
+    },
+    {
+      "id": "greek-yogurt",
+      "answer": "greek yogurt",
+      "category": "dairy",
+      "description": "The thick kind."
+    },
+    {
+      "id": "green-bean-casserole",
+      "answer": "green bean casserole",
+      "category": "side",
+      "description": "Holiday bake in creamy mushroom sauce."
+    },
+    {
+      "id": "green-beans",
+      "answer": "green beans",
+      "category": "vegetable",
+      "description": "Long pods."
+    },
+    {
+      "id": "green-onion",
+      "answer": "green onion",
+      "category": "vegetable",
+      "description": "Mild, sliced on top."
+    },
+    {
+      "id": "green-tea",
+      "answer": "green tea",
+      "category": "drink",
+      "description": "A pale brew."
+    },
+    {
+      "id": "grilled-cheese",
+      "answer": "grilled cheese",
+      "category": "sandwich",
+      "description": "Toasted around something melted."
+    },
+    {
+      "id": "grits",
+      "answer": "grits",
+      "category": "breakfast",
+      "description": "Southern corn porridge."
+    },
+    {
+      "id": "guacamole",
+      "answer": "guacamole",
+      "category": "condiment",
+      "description": "Mashed avocado with lime."
+    },
+    {
+      "id": "gumbo",
+      "answer": "gumbo",
+      "category": "soup",
+      "description": "Thick Louisiana stew."
+    },
+    {
+      "id": "gummy-bears",
+      "answer": "gummy bears",
+      "category": "snack",
+      "description": "Chewy fruit shaped candies."
+    }
+  ]
+}

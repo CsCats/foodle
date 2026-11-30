@@ -1,0 +1,23 @@
+{
+  "letter": "n",
+  "words": [
+    {
+      "id": "naan",
+      "answer": "naan",
+      "category": "bread",
+      "description": "Soft blistered flatbread."
+    },
+    {
+      "id": "nachos",
+      "answer": "nachos",
+      "category": "dish",
+      "description": "Chips loaded with cheese."
+    },
+    {
+      "id": "nectarine",
+      "answer": "nectarine",
+      "category": "fruit",
+      "description": "A smooth skinned peach."
+    }
+  ]
+}

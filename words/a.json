@@ -1,0 +1,113 @@
+{
+  "letter": "a",
+  "words": [
+    {
+      "id": "acorn-squash",
+      "answer": "acorn squash",
+      "category": "vegetable",
+      "description": "Small ridged winter gourd."
+    },
+    {
+      "id": "alfredo-sauce",
+      "answer": "alfredo sauce",
+      "category": "condiment",
+      "description": "Creamy white pasta coating."
+    },
+    {
+      "id": "almonds",
+      "answer": "almonds",
+      "category": "snack",
+      "description": "Oval nuts, raw or roasted."
+    },
+    {
+      "id": "american-cheese",
+      "answer": "american cheese",
+      "category": "dairy",
+      "description": "Melty deli slices."
+    },
+    {
+      "id": "anchovies",
+      "answer": "anchovies",
+      "category": "seafood",
+      "description": "Tiny salty fish on pizza."
+    },
+    {
+      "id": "angel-food-cake",
+      "answer": "angel food cake",
+      "category": "dessert",
+      "description": "Very light white sponge."
+    },
+    {
+      "id": "apple",
+      "answer": "apple",
+      "category": "fruit",
+      "description": "The lunchbox fruit."
+    },
+    {
+      "id": "apple-cider",
+      "answer": "apple cider",
+      "category": "drink",
+      "description": "Cloudy autumn drink."
+    },
+    {
+      "id": "apple-crisp",
+      "answer": "apple crisp",
+      "category": "dessert",
+      "description": "Baked fruit with an oat top."
+    },
+    {
+      "id": "apple-juice",
+      "answer": "apple juice",
+      "category": "drink",
+      "description": "Clear breakfast drink."
+    },
+    {
+      "id": "apple-pie",
+      "answer": "apple pie",
+      "category": "dessert",
+      "description": "Double crust, spiced filling."
+    },
+    {
+      "id": "applesauce",
+      "answer": "applesauce",
+      "category": "snack",
+      "description": "Mashed and cooked, from a jar."
+    },
+    {
+      "id": "apricot",
+      "answer": "apricot",
+      "category": "fruit",
+      "description": "Small orange stone fruit."
+    },
+    {
+      "id": "artichoke",
+      "answer": "artichoke",
+      "category": "vegetable",
+      "description": "Tough leaves, tender heart."
+    },
+    {
+      "id": "arugula",
+      "answer": "arugula",
+      "category": "vegetable",
+      "description": "Peppery salad leaves."
+    },
+    {
+      "id": "asparagus",
+      "answer": "asparagus",
+      "category": "vegetable",
+      "description": "Green spears."
+    },
+    {
+      "id": "avocado",
+      "answer": "avocado",
+      "category": "vegetable",
+      "description": "Creamy and green."
+    },
+    {
+      "id": "avocado-toast",
+      "answer": "avocado toast",
+      "category": "breakfast",
+      "description": "Mashed green fruit on browned bread."
+    }
+  ]
+}

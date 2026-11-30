@@ -1,0 +1,374 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f3efe7;
+  --color-ink: #1c1917;
+  --color-card: #fffcf8;
+  --color-line: #e4ddd2;
+  --color-muted: #746b62;
+  --color-accent: #b8432f;
+  --color-correct: #2f7d4a;
+  --color-present: #c47d12;
+  --color-absent: #a39b92;
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.icon-btn {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-muted);
+}
+
+.icon-btn:active {
+  border-color: transparent;
+  background: var(--color-ink);
+  color: white;
+}
+
+.icon-btn:disabled {
+  opacity: 0.3;
+}
+
+.icon-btn.today-btn {
+  width: auto;
+  padding-inline: 0.7rem;
+  font-size: 0.75rem;
+}
+
+::selection {
+  background: #f0d2c8;
+}
+
+.tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 0.4rem;
+  border: 2px solid var(--color-line);
+  background: white;
+  color: var(--color-ink);
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.tile[data-mark='correct'],
+.tile[data-mark='revealed'] {
+  border-color: transparent;
+  background: var(--color-correct);
+  color: white;
+}
+
+.tile[data-mark='present'] {
+  border-color: transparent;
+  background: var(--color-present);
+  color: white;
+}
+
+.tile[data-mark='absent'] {
+  border-color: transparent;
+  background: var(--color-absent);
+  color: white;
+}
+
+.tile[data-mark='answer'] {
+  border-color: transparent;
+  background: var(--color-ink);
+  color: white;
+}
+
+.tile[data-draft='1'] {
+  border-color: #57534e;
+}
+
+.tile[data-pop='1'] {
+  animation: pop 300ms ease;
+}
+
+.tile[data-win='1'] {
+  animation: win-bounce 1000ms both;
+  animation-delay: calc(var(--i) * 100ms);
+}
+
+.jiggle {
+  animation: jiggle 600ms;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.14);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes win-bounce {
+  0%,
+  20% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+  80% {
+    transform: translateY(2px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes jiggle {
+  10%,
+  90% {
+    transform: translateX(-1px);
+  }
+  20%,
+  80% {
+    transform: translateX(2px);
+  }
+  30%,
+  50%,
+  70% {
+    transform: translateX(-4px);
+  }
+  40%,
+  60% {
+    transform: translateX(4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jiggle,
+  .tile[data-pop='1'],
+  .tile[data-win='1'],
+  .key[data-spent='1'],
+  .try[data-spent='1'],
+  .guess-in,
+  .toast {
+    animation: none;
+  }
+
+  .share > span {
+    transition: none;
+    transform: none;
+  }
+}
+
+.mode:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.key {
+  display: grid;
+  height: 2.85rem;
+  min-width: 0;
+  place-items: center;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 0.45rem;
+  background: #e7e1d8;
+  color: var(--color-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.key[data-mark='correct'] {
+  background: var(--color-correct);
+  color: white;
+}
+
+.key[data-mark='present'] {
+  background: var(--color-present);
+  color: white;
+}
+
+.key[data-mark='absent'] {
+  background: var(--color-absent);
+  color: white;
+}
+
+.key[data-spent='1'] {
+  animation: pop 300ms ease;
+}
+
+.key[data-picked='1'] {
+  box-shadow: inset 0 0 0 2px var(--color-ink);
+}
+
+.key[data-mark][data-picked='1'] {
+  box-shadow: inset 0 0 0 2px white;
+}
+
+.key[data-ready='1'] {
+  background: var(--color-ink);
+  color: white;
+}
+
+.key:disabled {
+  cursor: default;
+}
+
+.day:focus-visible,
+.month:focus-visible,
+.icon-btn:focus-visible,
+.chip:focus-visible,
+.fill:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .icon-btn:hover:not(:disabled):not([aria-pressed='true']),
+  .icon-live:hover:not(:disabled) {
+    border-color: transparent;
+    background: #e6dfd3;
+    color: var(--color-ink);
+  }
+
+  .chip:hover:not(:disabled):not([data-on='1']) {
+    background: #e6dfd3;
+  }
+
+  .fill:hover:not(:disabled),
+  .chip[data-on='1']:hover:not(:disabled) {
+    background: #3a342f;
+  }
+
+  .danger:hover:not(:disabled) {
+    background: #9c3828;
+  }
+
+  .key:hover:not(:disabled) {
+    filter: brightness(0.97);
+  }
+
+  .day:not(:disabled):hover,
+  .month:not(:disabled):hover {
+    background: #e6dfd3;
+  }
+
+  .day:not(:disabled):active,
+  .month:not(:disabled):active {
+    background: var(--color-ink);
+    color: white;
+  }
+
+  .quiet:hover {
+    opacity: 0.6;
+  }
+}
+
+.share {
+  display: inline-grid;
+  place-items: center;
+}
+
+.share > span {
+  grid-area: 1 / 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+  transition:
+    opacity 220ms ease,
+    transform 220ms ease;
+}
+
+.share > span[data-show='0'] {
+  opacity: 0;
+  transform: translateY(-0.35rem);
+}
+
+.toast {
+  animation: toast-life 1.6s ease forwards;
+}
+
+.guess-in {
+  animation: rise 280ms ease-out;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.try[data-spent='1'] {
+  animation: try-spent 420ms ease;
+}
+
+@keyframes try-spent {
+  0% {
+    transform: scale(1);
+    background-color: var(--color-ink);
+  }
+  35% {
+    transform: scale(1.85);
+    background-color: var(--color-absent);
+  }
+  100% {
+    transform: scale(1);
+    background-color: var(--color-line);
+  }
+}
+
+@keyframes toast-life {
+  0%,
+  78% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}

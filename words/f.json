@@ -1,0 +1,131 @@
+{
+  "letter": "f",
+  "words": [
+    {
+      "id": "fajitas",
+      "answer": "fajitas",
+      "category": "dish",
+      "description": "Sizzling peppers and meat."
+    },
+    {
+      "id": "falafel",
+      "answer": "falafel",
+      "category": "dish",
+      "description": "Fried chickpea balls."
+    },
+    {
+      "id": "feta",
+      "answer": "feta",
+      "category": "dairy",
+      "description": "Salty and crumbly."
+    },
+    {
+      "id": "fettuccine-alfredo",
+      "answer": "fettuccine alfredo",
+      "category": "dish",
+      "description": "Wide pasta in a creamy cheese sauce."
+    },
+    {
+      "id": "fig",
+      "answer": "fig",
+      "category": "fruit",
+      "description": "Soft and seedy."
+    },
+    {
+      "id": "fish-and-chips",
+      "answer": "fish and chips",
+      "category": "dish",
+      "description": "Battered fillets and thick fries."
+    },
+    {
+      "id": "fish-sticks",
+      "answer": "fish sticks",
+      "category": "dish",
+      "description": "Breaded rectangles from the freezer."
+    },
+    {
+      "id": "flan",
+      "answer": "flan",
+      "category": "dessert",
+      "description": "Custard with liquid caramel."
+    },
+    {
+      "id": "flour",
+      "answer": "flour",
+      "category": "pantry",
+      "description": "Powder for dough."
+    },
+    {
+      "id": "french-dip",
+      "answer": "french dip",
+      "category": "sandwich",
+      "description": "Roast beef with a cup of juices."
+    },
+    {
+      "id": "french-fries",
+      "answer": "french fries",
+      "category": "side",
+      "description": "The side with a burger."
+    },
+    {
+      "id": "french-onion-soup",
+      "answer": "french onion soup",
+      "category": "soup",
+      "description": "Dark broth under melted cheese."
+    },
+    {
+      "id": "french-toast",
+      "answer": "french toast",
+      "category": "breakfast",
+      "description": "Soaked bread, griddled, with syrup."
+    },
+    {
+      "id": "fried-chicken",
+      "answer": "fried chicken",
+      "category": "dish",
+      "description": "The crispy bucket kind."
+    },
+    {
+      "id": "fried-eggs",
+      "answer": "fried eggs",
+      "category": "breakfast",
+      "description": "Sunny side or over easy."
+    },
+    {
+      "id": "fried-rice",
+      "answer": "fried rice",
+      "category": "dish",
+      "description": "Grains tossed in a hot pan."
+    },
+    {
+      "id": "fried-shrimp",
+      "answer": "fried shrimp",
+      "category": "dish",
+      "description": "Breaded and golden."
+    },
+    {
+      "id": "frozen-yogurt",
+      "answer": "frozen yogurt",
+      "category": "dessert",
+      "description": "Tangy soft serve."
+    },
+    {
+      "id": "fruit-snacks",
+      "answer": "fruit snacks",
+      "category": "snack",
+      "description": "Chewy lunchbox gummies."
+    },
+    {
+      "id": "fudge",
+      "answer": "fudge",
+      "category": "dessert",
+      "description": "Dense squares."
+    },
+    {
+      "id": "funnel-cake",
+      "answer": "funnel cake",
+      "category": "dessert",
+      "description": "Drizzled batter, powdered sugar."
+    }
+  ]
+}
