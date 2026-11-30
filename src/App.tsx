@@ -488,12 +488,12 @@ export default function App() {
 
       {screen.kind !== 'calendar' && word && game && playing && (
         <footer className="shrink-0 pb-3">
-          <div className="grid grid-cols-2 rounded-full bg-card p-1 text-sm">
+          <div className="grid grid-cols-2 rounded-full bg-line p-0.5 text-sm">
             <button
               type="button"
               disabled={mode === 'letter'}
               onClick={() => pickMode('letter')}
-              className={`mode chip rounded-full py-1.5 ${mode === 'letter' ? 'bg-ink text-white' : 'text-muted'}`}
+              className={`mode chip rounded-full border-0 py-1.5 ${mode === 'letter' ? 'bg-ink text-white' : 'bg-transparent text-muted'}`}
               aria-pressed={mode === 'letter'}
             >
               Letter
@@ -502,7 +502,7 @@ export default function App() {
               type="button"
               disabled={mode === 'solve'}
               onClick={() => pickMode('solve')}
-              className={`mode chip rounded-full py-1.5 ${mode === 'solve' ? 'bg-ink text-white' : 'text-muted'}`}
+              className={`mode chip rounded-full border-0 py-1.5 ${mode === 'solve' ? 'bg-ink text-white' : 'bg-transparent text-muted'}`}
               aria-pressed={mode === 'solve'}
             >
               Solve
